@@ -11,9 +11,8 @@
             box-sizing: border-box;
         }
         body {
-            background: #0d0d0d;
-            color: #fff;
-            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #cccccc;
+            font-family: Arial, sans-serif;
             min-height: 100vh;
             padding: 20px;
         }
@@ -27,13 +26,11 @@
             margin: 30px 0 10px;
             letter-spacing: 4px;
             text-transform: uppercase;
-            background: linear-gradient(90deg, #ff2d55, #ff6b6b);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+            color: #000000;
         }
         .subtitle {
             text-align: center;
-            color: #aaa;
+            color: #444444;
             margin-bottom: 40px;
             font-size: 1rem;
         }
@@ -43,47 +40,44 @@
             gap: 20px;
         }
         .card {
-            background: #1a1a1a;
-            border: 1px solid #333;
+            background-color: #ffffff !important;
             border-radius: 12px;
             padding: 25px 20px;
             text-align: center;
+            box-shadow: 0 0 20px #ff2b4a, 0 0 40px rgba(255, 43, 74, 0.4);
             transition: all 0.25s ease;
             cursor: pointer;
         }
         .card:hover {
-            border-color: #ff2d55;
             transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(255, 45, 85, 0.25);
+            box-shadow: 0 0 30px #ff2b4a, 0 0 60px rgba(255, 43, 74, 0.5);
         }
         .card h2 {
             font-size: 1.3rem;
             margin-bottom: 12px;
-            color: #ff2d55;
+            color: #000000;
         }
-        .card p {
-            color: #888;
+        .card > .descricao {
+            color: #666666;
             font-size: 0.9rem;
-            margin-bottom: 18px;
+            margin-bottom: 25px;
         }
-        .card a {
-            display: inline-block;
-            background: #ff2d55;
-            color: white;
-            text-decoration: none;
-            padding: 10px 22px;
-            border-radius: 30px;
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: background 0.2s;
+        .video-card {
+            background-color: #ffffff !important;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 25px #ff2b4a, 0 0 50px rgba(255, 43, 74, 0.5);
         }
-        .card a:hover {
-            background: #e02548;
+        video {
+            width: 100%;
+            border-radius: 8px;
+            display: block;
         }
         footer {
             text-align: center;
             margin-top: 50px;
-            color: #555;
+            color: #666666;
             font-size: 0.85rem;
         }
     </style>
@@ -92,196 +86,167 @@
     <div class="container">
         <h1>Vazados</h1>
         <p class="subtitle">Escolha uma opção abaixo</p>
-
         <div class="grid">
-            <!-- Opção 1 -->
+
+            <!-- Opção 1 - Gêmeos -->
             <div class="card">
                 <h2>Gemeos</h2>
-                <p>Clique para assistir</p>
-                <video controls style="width:100%; border-radius:8px; margin-bottom:15px;">
-    <source src="Video.1.mov" type="video/quicktime">
-    Seu navegador não suporta vídeo.
-</video>
-                <footer>
-                    Aproveite!
-                </footer>
-
-<video controls style="width:100%; border-radius:8px; margin-bottom:15px;">
-    <source src="Video.2.mov" type="video/quicktime">
-    Seu navegador não suporta vídeo.
-</video>
-                <footer>
-                    Aproveite!
-                </footer>
-
-<video controls style="width:100%; border-radius:8px;">
-    <source src="Video.3.mov" type="video/quicktime">
-    Seu navegador não suporta vídeo.
-</video
+                <p class="descricao">Clique para assistir</p>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.1.mov" type="video/quicktime">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.2.mov" type="video/quicktime">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.3.mov" type="video/quicktime">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
             </div>
-            <footer>
-                Aproveite!
-            </footer>
 
-            <!-- Opção 2 -->
-           <div class="card">
-    <h2>17v2</h2>
-    <p>Clique para assistir</p>
-    <video controls style="width:100%; border-radius:8px;">
-        <source src="Video.1.MP4" type="video/mp4">
-        Seu navegador não suporta vídeo.
-    </video>
-</div>
-            <footer>
-                Aproveite
-            </footer>
-
-            <!-- Opção 3 -->
+            <!-- Opção 2 - 17v2 -->
             <div class="card">
-    <h2>Nikolas</h2>
-    <p>Clique para assistir</p>
-    <video controls style="width:100%; border-radius:8px;">
-        <source src="Video.2.MP4" type="video/mp4">
-        Seu navegador não suporta vídeo.
-    </video>
-</div>
-              <footer>
-                  Aproveite!
-              </footer>
-            
-            <!-- Opção 4 -->
-          <div class="card">
-    <h2>Bocade09</h2>
-    <p>Clique para assistir</p>
-    <video controls style="width:100%; border-radius:8px;">
-        <source src="Video.7.MP4" type="video/mp4">
-        Seu navegador não suporta vídeo.
-    </video>
-</div>
-            <footer>
-                Aproveite!
-            </footer>
+                <h2>17v2</h2>
+                <p class="descricao">Clique para assistir</p>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.1.MP4" type="video/mp4">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+            </div>
 
-            <!-- Opção 5 -->
-   <div class="card">
-    <h2>Cascavel5v1</h2>
-    <p>Clique para assistir</p>
-    <video controls style="width:100%; border-radius:8px;">
-        <source src="Video.8.mp4" type="video/mp4">
-        Seu navegador não suporta vídeo.
-    </video>
-</div>
-
-             <footer>
-                 Aproveite!
-             </footer>
-                  
-            <!-- Opção 6 -->
-     <div class="card">
-    <h2>mellace</h2>
-    <p>Clique para assistir</p>
-    <video controls style="width:100%; border-radius:8px;">
-        <source src="Video.10.MP4" type="video/mp4">
-        Seu navegador não suporta vídeo.
-    </video>
-</div>
-
-
-                 <footer>
-                     Aproveite!
-                 </footer>
-            
-            <!-- Opção 7 -->
-             <div class="card">
-    <h2>Paqueta</h2>
-    <p>Clique para assistir</p>
-    <video controls style="width:100%; border-radius:8px;">
-        <source src="Video.9.MP4" type="video/mp4">
-        Seu navegador não suporta vídeo.
-    </video>
-             </div>
-            <footer>
-                Aproveite!
-            </footer>
-            
-            <!-- Opção 8 -->
-           <div class="card">
-    <h2>Surfista</h2>
-    <p>Clique para assistir</p>
-    <video controls style="width:100%; border-radius:8px;">
-        <source src="Video.11.MP4" type="video/mp4">
-        Seu navegador não suporta vídeo.
-    </video>
-</div>
-             <footer>
-                 Aproveite!
-             </footer>
-           
-            <!-- Opção 9 -->
-<div class="card">
-    <h2>Zago</h2>
-    <p>Clique para assistir</p>
-    <video controls style="width:100%; border-radius:8px;">
-        <source src="Video.13.mov" type="video/quicktime">
-        Seu navegador não suporta vídeo.
-    </video>
-</div>
-             <footer>
-               Aproveite!
-             </footer> 
-        
-              
-
-            <!-- Opção 10 -->
+            <!-- Opção 3 - Nikolas -->
             <div class="card">
-    <h2>Canguru</h2>
-    <p>Clique para assistir</p>
-    <video controls style="width:100%; border-radius:8px;">
-        <source src="Video.15.MP4" type="video/mp4">
-        Seu navegador não suporta vídeo.
-    </video>
-</div> 
+                <h2>Nikolas</h2>
+                <p class="descricao">Clique para assistir</p>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.2.MP4" type="video/mp4">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+            </div>
 
-     
+            <!-- Opção 4 - Bocade09 -->
+            <div class="card">
+                <h2>Bocade09</h2>
+                <p class="descricao">Clique para assistir</p>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.7.MP4" type="video/mp4">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+            </div>
 
+            <!-- Opção 5 - Cascavel5v1 -->
+            <div class="card">
+                <h2>Cascavel5v1</h2>
+                <p class="descricao">Clique para assistir</p>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.8.mp4" type="video/mp4">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+            </div>
 
+            <!-- Opção 6 - mellace -->
+            <div class="card">
+                <h2>mellace</h2>
+                <p class="descricao">Clique para assistir</p>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.10.MP4" type="video/mp4">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+            </div>
 
-            <!-- Opção 11 -->
- <div class="card">
-    <h2>Bernardo</h2>
-    <p>Clique para assistir</p>
-    <video controls style="width:100%; border-radius:8px;">
-        <source src="Video.30.MP4" type="video/mp4">
-        Seu navegador não suporta vídeo.
-    </video>
- </div>
+            <!-- Opção 7 - Paqueta -->
+            <div class="card">
+                <h2>Paqueta</h2>
+                <p class="descricao">Clique para assistir</p>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.9.MP4" type="video/mp4">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+            </div>
 
+            <!-- Opção 8 - Surfista -->
+            <div class="card">
+                <h2>Surfista</h2>
+                <p class="descricao">Clique para assistir</p>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.11.MP4" type="video/mp4">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+            </div>
 
-            <!-- Opção 12 -->
-   <div class="card">
-    <h2>Yuri Mirelles</h2>
-    <p>Clique para assistir</p>
-    <video controls style="width:100%; border-radius:8px;">
-        <source src="Video.20.MP4" type="video/mp4">
-        Seu navegador não suporta vídeo.
-    </video>
- </div>
-                   
+            <!-- Opção 9 - Zago -->
+            <div class="card">
+                <h2>Zago</h2>
+                <p class="descricao">Clique para assistir</p>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.13.mov" type="video/quicktime">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+            </div>
+
+            <!-- Opção 10 - Canguru -->
+            <div class="card">
+                <h2>Canguru</h2>
+                <p class="descricao">Clique para assistir</p>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.15.MP4" type="video/mp4">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+            </div>
+
+            <!-- Opção 11 - Bernardo -->
+            <div class="card">
+                <h2>Bernardo</h2>
+                <p class="descricao">Clique para assistir</p>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.30.MP4" type="video/mp4">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+            </div>
+
+            <!-- Opção 12 - Yuri Mirelles -->
+            <div class="card">
+                <h2>Yuri Mirelles</h2>
+                <p class="descricao">Clique para assistir</p>
+                <div class="video-card">
+                    <video controls>
+                        <source src="Video.20.MP4" type="video/mp4">
+                        Seu navegador não suporta vídeo.
+                    </video>
+                </div>
+            </div>
+
         </div>
-    <html
-            <footer
-        Aproveite!
-        <footer> 
-    </html>
 
+        <footer>Aproveite!</footer>
     </div>
-          
-            >
-            
-    
-        
-
-        
-
-
-         
+</body>
+</html>
